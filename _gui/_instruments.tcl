@@ -5242,7 +5242,8 @@ proc ListCopySelectToMFList {src} {
 
 proc RestoreInslessSystem {} {
 	global evv mach ins_file_lst tree ins o_nam ins_creation
-	global ins_concluding src pmask only_for_mix
+# RWD added dupl_mix
+	global ins_concluding src pmask only_for_mix dupl_mix
 
 	#CLEAR THE INSTRUMENT HILITELIST (ORIGINAL chlist REMAINS)
 	if {$ins(create)} {
